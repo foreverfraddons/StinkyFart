@@ -1,0 +1,15 @@
+name: Check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq lua5.1
+      - name: Lua syntax
+        run: for f in $(find StinkyFart -name '*.lua'); do luac5.1 -p "$f" || exit 1; done
+      - name: Every file the toc lists exists
+        run: |
+          cd StinkyFart
+          grep -v '^#' StinkyFart.toc | sed 's/\r$//' | grep -v '^\s*$' | while read -r f; do
+            f="${f//\\//}"; [ -f "$f" ] || { echo "missing $f"; exit 1; }; done

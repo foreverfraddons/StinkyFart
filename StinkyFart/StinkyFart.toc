@@ -1,0 +1,20 @@
+## Interface: 16001, 120007
+## Title: |cff40a640StinkyFart|r - Fart Leaderboard
+## Notes: The STINKY guild's fart leaderboard. Fart when an enemy player dies near you, score when you get honor for it, climb 14 fart ranks each season, earn badges, chat emojis and player card themes.
+## Author: Fatedfr (Baelgor Spiritbane)
+## Version: 2.0.4
+## Category: PvP
+## IconTexture: Interface\AddOns\StinkyFart\icon.tga
+## SavedVariables: StinkyFartDB
+
+Kit.lua
+UI.lua
+Leaderboard.lua
+FartRanks.lua
+Panel.lua
+Minimap.lua
+Rewards.lua
+EmojiPicker.lua
+PlayerCard.lua
+Loadout.lua
+WhatsNew.lua

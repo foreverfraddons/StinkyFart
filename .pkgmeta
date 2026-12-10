@@ -1,0 +1,8 @@
+package-as: StinkyFart
+
+move-folders:
+  StinkyFart/StinkyFart: StinkyFart
+
+ignore:
+  - README.md
+  - .github
